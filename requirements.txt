@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+httpx
+streamlit
+requests
+transformers
+torch
+pdfplumber
+python-multipart
